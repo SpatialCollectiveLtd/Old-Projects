@@ -1,0 +1,6 @@
+[submodule "zanzibarResilienceAcademy"]
+	path = zanzibarResilienceAcademy
+	url = https://github.com/SpatialCollectiveLtd/zanzibarResilienceAcademy.git
+[submodule "opencitiesZanzibar.github.io"]
+	path = opencitiesZanzibar.github.io
+	url = https://github.com/SpatialCollectiveLtd/opencitiesZanzibar.github.io.git
